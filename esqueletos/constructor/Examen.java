@@ -25,8 +25,11 @@ public class Examen {
         }
         System.out.println("Que material desea contruir: ")
         int material = scanner.nextint();
-        
-        
+
+        System.out.print("El material elegido es: " +materiales[material]);
+
+
+
 
     }
 
