@@ -14,20 +14,24 @@ public class Examen {
         int columnaCursor = 15;
 
         int[][] mundo;
-        for(i=0;i<filas;i++){
+        for(int i=0;i<filas;i++){
             for(j=0;j<columnas;j++){
                 mundo[i][j]=mosaicos[0];
                 System.out.print(mundo[i][j]);
             }
         }
-        for(i=0;i<materiales.length;i++){
+        for(int i=0;i<materiales.length;i++){
             System.out.println(materiales[i]);
         }
         System.out.println("Que material desea contruir: ")
         int material = scanner.nextint();
 
         System.out.print("El material elegido es: " +materiales[material]);
-
+        
+        
+        
+        String cursor = <0>;
+        
 
 
 
