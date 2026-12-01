@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class Examen {
     public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
         String[] mosaicos = { " . ", "[#]", "~~~", "^Y^" };
         String[] materiales = { "suelo", "pared", "agua", "árbol" };
@@ -11,6 +12,21 @@ public class Examen {
 
         int filaCursor = 7;
         int columnaCursor = 15;
+
+        int[][] mundo;
+        for(i=0;i<filas;i++){
+            for(j=0;j<columnas;j++){
+                mundo[i][j]=mosaicos[0];
+                System.out.print(mundo[i][j]);
+            }
+        }
+        for(i=0;i<materiales.length;i++){
+            System.out.println(materiales[i]);
+        }
+        System.out.println("Que material desea contruir: ")
+        int material = scanner.nextint();
+        
+        
 
     }
 
